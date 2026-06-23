@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Data
+data/processed/*.csv
+data/processed/*.db
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+*.env.local
+
+# Prophet model cache
+prophet_cache/
+
+# ML Models
+*.pkl
+*.h5
+*.joblib
+
+# Reports
+*.pdf
+*.html
